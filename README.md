@@ -45,7 +45,7 @@ You can customize the notification interval and message by editing these variabl
 
 ```python
 MESSAGE = "اللهم صل وسلم وبارك على سيدنا محمد"
-INTERVAL_MINUTES = 30
+INTERVAL_MINUTES = 5
 ```
 
 ## Run on Windows Startup
