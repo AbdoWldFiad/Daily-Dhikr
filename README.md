@@ -12,7 +12,7 @@ A lightweight Windows application that displays recurring desktop notifications 
 
 ##  Preview
 
-![[image.png]]
+![exampl](image.png)
 
 ##  Installation
 
