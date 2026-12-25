@@ -5,7 +5,7 @@ A lightweight Windows application that displays recurring desktop notifications 
 ##  Features
 
 - Displays a desktop notification with a daily Dhikr.
-- Automatically repeats notifications every 30 minutes.
+- Automatically repeats notifications every 5 minutes.
 - Lightweight and runs quietly in the background.
 - Can launch automatically when Windows starts.
 - Simple and easy to customize.
